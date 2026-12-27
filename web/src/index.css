@@ -1,0 +1,172 @@
+:root {
+  color: #1d1a16;
+  background: #f4efe6;
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+  line-height: 1.5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+textarea {
+  font: inherit;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr) 300px;
+  min-height: 100vh;
+}
+
+.layout > * {
+  min-width: 0;
+}
+
+.nav,
+.qa,
+.shell {
+  padding: 1.25rem;
+}
+
+.nav,
+.qa {
+  background: #ebe3d4;
+}
+
+.nav ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav button {
+  width: 100%;
+  text-align: left;
+  border: 0;
+  background: transparent;
+  padding: 0.55rem 0.4rem;
+  cursor: pointer;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.nav button.active {
+  background: #fffaf1;
+  border-radius: 6px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.75rem;
+  color: #6d6256;
+}
+
+.hero h1,
+.chapter h2,
+.qa h2,
+.diagram h2 {
+  margin: 0.2rem 0 0.6rem;
+}
+
+.meta,
+.mode {
+  color: #5c5349;
+}
+
+.mode.offline {
+  color: #8a4b08;
+}
+
+.summary,
+.rationale {
+  max-width: 70ch;
+}
+
+.diagram,
+.chapter,
+.hunk,
+.qa form {
+  background: #fffaf1;
+  border: 1px solid #e0d5c3;
+  border-radius: 10px;
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+.risks {
+  padding-left: 1.1rem;
+}
+
+.hunk header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+}
+
+.status {
+  margin-left: 0.5rem;
+  color: #6d6256;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.85rem;
+}
+
+.diff,
+.context pre,
+.answer {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.85rem;
+  overflow: auto;
+  background: #f7f1e6;
+  padding: 0.75rem;
+  border-radius: 8px;
+}
+
+.answer {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  max-width: 100%;
+}
+
+.line.add {
+  background: #e5f2d8;
+}
+
+.line.del {
+  background: #f8ddd6;
+}
+
+.mark,
+.lineno {
+  display: inline-block;
+  width: 1.5rem;
+  color: #7a7066;
+}
+
+.qa textarea {
+  width: 100%;
+  margin: 0.4rem 0 0.8rem;
+}
+
+.qa form,
+.qa .answer {
+  max-width: 100%;
+}
+
+.error {
+  color: #9b1c1c;
+}
+
+@media (max-width: 960px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}

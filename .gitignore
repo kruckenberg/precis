@@ -1,0 +1,26 @@
+# Build artifacts
+/bin/
+/precis
+/dist/
+web/node_modules/
+web/dist/
+internal/webui/dist/*
+!internal/webui/dist/index.html
+
+# Local tooling / scratch
+.work/
+coverage/
+*.out
+*.test
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Secrets and private fixtures
+.env
+.env.*
+local-fixtures/
+research/
